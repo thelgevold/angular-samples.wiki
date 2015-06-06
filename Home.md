@@ -11,13 +11,13 @@ Setup:
 The project uses TypeScript, so to get started you may have to run the following:
 
 
-Install TypeScript: npm install -g tsd
+1-Install TypeScript: npm install -g tsd
 
 
-Add the Angular 2 TypeScript definition: tsd query angular2 --action install
+2-Add the Angular 2 TypeScript definition: tsd query angular2 --action install
 
 
-Install the TypeScript compiler: npm install -g typescript@^1.5.0-beta
+3-Install the TypeScript compiler: npm install -g typescript@^1.5.0-beta
 
 
-Generate the app from TypeScript: tsc --watch -m commonjs -t es5 --emitDecoratorMetadata app.ts
+4-Generate the app from TypeScript: tsc --watch -m commonjs -t es5 --emitDecoratorMetadata app.ts

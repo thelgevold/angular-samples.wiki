@@ -9,7 +9,7 @@ http://www.syntaxsuccess.com/viewarticle/recursive-treeview-in-angular-2.0
 Setup: 
 
 The project uses TypeScript, so to get started you may have to run the following:<br/>
-Install TypeScript: npm install -g tsd
-Add the Angular 2 TypeScript definition: tsd query angular2 --action install
-Install the TypeScript compiler: npm install -g typescript@^1.5.0-beta
+Install TypeScript: npm install -g tsd<br/>
+Add the Angular 2 TypeScript definition: tsd query angular2 --action install<br/>
+Install the TypeScript compiler: npm install -g typescript@^1.5.0-beta<br/>
 Generate the app from TypeScript: tsc --watch -m commonjs -t es5 --emitDecoratorMetadata app.ts

@@ -1,6 +1,6 @@
 Welcome to the angular-2-samples wiki!
 
-The purpose of this repo is to demo Angular 2.0 concepts
+The purpose of this repo is to demo Angular 2.0 concepts. Currently the code is up to Angular 2.0 alpha.28
 
 Live Demo:
 

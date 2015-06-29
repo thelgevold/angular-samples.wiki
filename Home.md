@@ -16,6 +16,8 @@ http://www.syntaxsuccess.com/viewarticle/angular-2.0-grid
 
 http://www.syntaxsuccess.com/viewarticle/core-directives-in-angular-2.0
 
+http://www.syntaxsuccess.com/viewarticle/ignoring-angular-2.0-bindings
+
 Setup: 
 
 The project uses TypeScript, so to get started you may have to run the following:

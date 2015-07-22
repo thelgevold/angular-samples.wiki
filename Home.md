@@ -20,6 +20,8 @@ http://www.syntaxsuccess.com/viewarticle/ignoring-angular-2.0-bindings
 
 http://www.syntaxsuccess.com/viewarticle/routing-in-angular-2.0
 
+http://www.syntaxsuccess.com/viewarticle/angular-2.0-and-http
+
 Setup: 
 
 The project uses TypeScript, so to get started you may have to run the following:

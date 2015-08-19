@@ -8,6 +8,8 @@ http://www.syntaxsuccess.com/angular-2-samples/
 
 Component links:
 
+http://www.syntaxsuccess.com/viewarticle/virtualized-spreadsheet-component-in-angular-2.0
+
 http://www.syntaxsuccess.com/viewarticle/angular-2.0-input-values-and-binding
 
 http://www.syntaxsuccess.com/viewarticle/recursive-treeview-in-angular-2.0  

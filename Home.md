@@ -14,6 +14,8 @@ http://www.syntaxsuccess.com/viewarticle/virtualized-spreadsheet-component-in-an
 
 http://www.syntaxsuccess.com/viewarticle/angular-2.0-input-values-and-binding
 
+http://www.syntaxsuccess.com/viewarticle/using-jquery-with-angular-2.0
+
 http://www.syntaxsuccess.com/viewarticle/recursive-treeview-in-angular-2.0  
 
 http://www.syntaxsuccess.com/viewarticle/angular-2.0-grid

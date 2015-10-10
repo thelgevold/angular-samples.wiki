@@ -8,6 +8,8 @@ http://www.syntaxsuccess.com/angular-2-samples/
 
 Component links:
 
+http://www.syntaxsuccess.com/viewarticle/lazy-loading-in-angular-2.0
+
 http://www.syntaxsuccess.com/viewarticle/integrating-react-with-angular-2.0
 
 http://www.syntaxsuccess.com/viewarticle/virtualized-spreadsheet-component-in-angular-2.0

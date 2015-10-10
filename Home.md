@@ -28,4 +28,6 @@ http://www.syntaxsuccess.com/viewarticle/routing-in-angular-2.0
 
 http://www.syntaxsuccess.com/viewarticle/angular-2.0-and-http
 
+http://www.syntaxsuccess.com/viewarticle/input-controls-in-angular-2.0
+
 See the readme file for instructions for how to configure the project.
